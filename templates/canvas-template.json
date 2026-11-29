@@ -1,5 +1,5 @@
-{
-  "source": "..\\初始简历.docx",
+﻿{
+  "source": "(template)",
   "page": {
     "width": 595.3,
     "height": 841.9
@@ -124,7 +124,7 @@
       "capacity_cjk": 10
     },
     {
-      "signature": "刘露",
+      "signature": "(姓名)",
       "x": -35.6,
       "y": -30.3,
       "width": 281.9,

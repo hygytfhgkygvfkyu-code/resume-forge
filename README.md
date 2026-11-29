@@ -40,6 +40,30 @@ pip install -e .          # lxml + pillow
 Text measurement uses an installed CJK font (`Microsoft YaHei` on Windows, PingFang
 on macOS, Noto CJK on Linux). Pass `--font <file>` to override.
 
+## Quick start for someone else
+
+```bash
+git clone https://github.com/hygytfhgkygvfkyu-code/resume-forge
+cd resume-forge
+pip install -e .
+
+# 1. measure the template you already have
+resumeforge inspect 我的简历.docx -o templates/mine.json
+
+# 2. write an edit spec (see examples/), then apply + check
+resumeforge edit 我的简历.docx --edits edits.json -o 新简历.docx --check
+
+# 3. optional: make it an agent skill
+mkdir -p ~/.dsh/skills && cp -r skills/resume-tailor ~/.dsh/skills/
+```
+
+The bundled `templates/canvas-template.json` is one concrete layout (a designed
+resume with five floating text boxes, 19pt exact line spacing). It is an example,
+not a requirement — run `inspect` on your own file and the numbers come from it.
+
+For an agent workflow, `SKILL.md` adds the judgement layer: read the JD, check
+each box's line budget from the profile, write the spec, apply with `--check`.
+
 ## The three commands
 
 ### 1. `inspect` — measure the template

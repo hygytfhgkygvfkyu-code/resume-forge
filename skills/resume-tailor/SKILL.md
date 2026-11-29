@@ -8,6 +8,14 @@ description: Tailor a designed .docx resume to one job description without movin
 The engine (`resumeforge`) guarantees the layout; this skill supplies the
 judgement: what to change, what to cut, and what to say instead.
 
+## 前置
+
+```bash
+pip install -e .        # 在仓库根目录装一次；没装就用 python -m resumeforge 代替 resumeforge
+```
+
+命令都在**仓库根目录**执行；`<简历.docx>` 用绝对路径或相对仓库的路径。
+
 ## When to use
 
 - 用户贴了一个 JD，要求「按这个改一版简历」
@@ -21,7 +29,6 @@ Not for: 从零做一份新简历（那是排版问题，不是改写问题）�
 ### 1. 先量模板，不要凭感觉写
 
 ```bash
-cd resume-forge
 resumeforge inspect "<简历.docx>" -o profile.json
 ```
 
@@ -75,3 +82,4 @@ resumeforge edit "<简历.docx>" --edits edits.json -o "<新文件>.docx" --chec
 - `verify` 返回 0 problem
 - 逐条对比 JD 职责，说清哪条命中了、哪条是缺口
 - 用户需要确认的事实项（可实习时长、某段经历是否属实）单独列出来
+

@@ -1,5 +1,5 @@
-# 用一个真实模板跑一遍完整链路：inspect -> edit --check -> verify
-# 用法：python examples/demo.py "..\刘露-COO实习生-简历.docx"
+﻿# 用一个真实模板跑一遍完整链路：inspect -> edit --check -> verify
+# 用法：python examples/demo.py "<任意简历.docx>"
 import json
 import subprocess
 import sys
@@ -47,3 +47,4 @@ def main(source: str) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv[1] if len(sys.argv) > 1 else "初始简历.docx"))
+
