@@ -8,3 +8,7 @@ __pycache__/
 # 简历本身含个人信息，不进仓库
 *.docx
 !templates/*.json
+
+# gh 登录凭据（绝不入库）
+.ghconfig/
+login.log
