@@ -1,0 +1,140 @@
+{
+  "source": "..\\初始简历.docx",
+  "page": {
+    "width": 595.3,
+    "height": 841.9
+  },
+  "inset": 7.2,
+  "boxes": [
+    {
+      "signature": "语言类：大学英语四级、六级证书，初级经济",
+      "x": -20.8,
+      "y": 508.3,
+      "width": 521.9,
+      "height": 121.5,
+      "line_height": 18.0,
+      "inset": 7.2,
+      "lines_fit": 5.95,
+      "paragraphs": 5,
+      "font_size": 11.0,
+      "capacity_cjk": 46
+    },
+    {
+      "signature": "我性格开朗外向，面对新环境、新集体能快速",
+      "x": -20.8,
+      "y": 630.9,
+      "width": 521.9,
+      "height": 113.4,
+      "line_height": 18.0,
+      "inset": 7.2,
+      "lines_fit": 5.5,
+      "paragraphs": 2,
+      "font_size": 11.0,
+      "capacity_cjk": 46
+    },
+    {
+      "signature": "自我评价",
+      "x": -20.8,
+      "y": 604.5,
+      "width": 159.8,
+      "height": 43.5,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 1.53,
+      "paragraphs": 1,
+      "font_size": 14.0,
+      "capacity_cjk": 10
+    },
+    {
+      "signature": "技能证书",
+      "x": -20.8,
+      "y": 492.4,
+      "width": 159.8,
+      "height": 27.1,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 0.67,
+      "paragraphs": 1,
+      "font_size": 14.0,
+      "capacity_cjk": 10
+    },
+    {
+      "signature": "2024.09-2028.06     ",
+      "x": -20.8,
+      "y": 96.9,
+      "width": 521.9,
+      "height": 128.8,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 6.02,
+      "paragraphs": 5,
+      "font_size": 11.0,
+      "capacity_cjk": 46
+    },
+    {
+      "signature": "2024.12-2025.2      ",
+      "x": -20.8,
+      "y": 239.6,
+      "width": 521.9,
+      "height": 253.8,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 12.6,
+      "paragraphs": 10,
+      "font_size": 11.0,
+      "capacity_cjk": 46
+    },
+    {
+      "signature": "年龄：20岁              ",
+      "x": -35.6,
+      "y": 13.3,
+      "width": 367.1,
+      "height": 53.0,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 2.03,
+      "paragraphs": 2,
+      "font_size": 10.5,
+      "capacity_cjk": 33
+    },
+    {
+      "signature": "教育背景",
+      "x": -20.8,
+      "y": 79.5,
+      "width": 159.8,
+      "height": 26.4,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 0.63,
+      "paragraphs": 1,
+      "font_size": 14.0,
+      "capacity_cjk": 10
+    },
+    {
+      "signature": "工作经历",
+      "x": -20.8,
+      "y": 215.7,
+      "width": 159.8,
+      "height": 26.4,
+      "line_height": 19.0,
+      "inset": 7.2,
+      "lines_fit": 0.63,
+      "paragraphs": 1,
+      "font_size": 14.0,
+      "capacity_cjk": 10
+    },
+    {
+      "signature": "刘露",
+      "x": -35.6,
+      "y": -30.3,
+      "width": 281.9,
+      "height": 58.0,
+      "line_height": 28.8,
+      "inset": 7.2,
+      "lines_fit": 1.51,
+      "paragraphs": 2,
+      "font_size": 24.0,
+      "capacity_cjk": 11
+    }
+  ]
+}

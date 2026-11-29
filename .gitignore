@@ -1,0 +1,10 @@
+# 本地生成的中间产物
+.demo/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 简历本身含个人信息，不进仓库
+*.docx
+!templates/*.json
